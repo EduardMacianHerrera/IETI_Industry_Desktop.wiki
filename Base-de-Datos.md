@@ -1,1 +1,2 @@
-Welcome to the IETI_Industry_Desktop wiki!
+Para nuestra aplicación de escritorio necesitamos almacenar algunos datos. Para ello hemos creado algunas bases de datos básicas en SQLite. 
+Tenemos por un lado la base de datos principal database. En esta tenemos dos tablas que empleamos para la aplicación, una para guardar los nombres de usuarios junto a su contraseña cifrada y otra para guardar los snapshots. Tenemos otras dos bases de datos, salt y pepper, en salt, las cuales añaden seguridad adicional a la contraseña al guardar cadenas de texto que son necesarias también para desencriptar la contraseña.
